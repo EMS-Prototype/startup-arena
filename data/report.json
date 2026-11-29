@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T04:19:56.318Z",
+  "generatedAt": "2026-11-29T13:51:25.537Z",
   "boardsTried": 46,
-  "boardsOk": 26,
+  "boardsOk": 27,
   "report": [
     {
       "company": "Adobe",
@@ -23,7 +23,7 @@
       "ats": "workday",
       "slug": "browserstack",
       "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "error": "workday Jaipur: error HTTP 429"
     },
     {
       "company": "Cars24",
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 295,
-      "matched": 87
+      "totalOpenRoles": 298,
+      "matched": 86
     },
     {
       "company": "Healthians",
@@ -264,7 +264,7 @@
       "ats": "workday",
       "slug": "samsung",
       "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "error": "workday Jaipur: error HTTP 429"
     },
     {
       "company": "Sarvam AI",
@@ -293,8 +293,9 @@
       "company": "Sprinklr",
       "ats": "workday",
       "slug": "sprinklr",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Swiggy",
