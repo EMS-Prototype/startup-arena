@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T16:21:28.379Z",
+  "generatedAt": "2026-12-01T09:08:20.061Z",
   "boardsTried": 46,
-  "boardsOk": 24,
+  "boardsOk": 27,
   "report": [
     {
       "company": "Adobe",
@@ -37,8 +37,9 @@
       "company": "Celebal Technologies",
       "ats": "workable",
       "slug": "celebal-technologies",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Chargebee",
@@ -81,7 +82,7 @@
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 120,
+      "totalOpenRoles": 121,
       "matched": 0
     },
     {
@@ -118,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 294,
-      "matched": 88
+      "totalOpenRoles": 297,
+      "matched": 85
     },
     {
       "company": "Healthians",
@@ -155,15 +156,16 @@
       "company": "Innovaccer",
       "ats": "workable",
       "slug": "innovaccer-analytics",
-      "status": "error",
-      "error": "HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 91,
+      "matched": 56
     },
     {
       "company": "Ixigo",
       "ats": "smartrecruiters",
       "slug": "ixigo",
       "status": "ok",
-      "totalOpenRoles": 8,
+      "totalOpenRoles": 7,
       "matched": 0
     },
     {
@@ -185,7 +187,7 @@
       "ats": "lever",
       "slug": "meesho",
       "status": "ok",
-      "totalOpenRoles": 60,
+      "totalOpenRoles": 62,
       "matched": 0
     },
     {
@@ -232,8 +234,8 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 198,
-      "matched": 113
+      "totalOpenRoles": 191,
+      "matched": 107
     },
     {
       "company": "Pine Labs",
@@ -291,8 +293,9 @@
       "company": "Sprinklr",
       "ats": "workday",
       "slug": "sprinklr",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Swiggy",
@@ -338,7 +341,7 @@
       "ats": "lever",
       "slug": "zeta",
       "status": "ok",
-      "totalOpenRoles": 38,
+      "totalOpenRoles": 37,
       "matched": 0
     },
     {
@@ -346,7 +349,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 383,
+      "totalOpenRoles": 390,
       "matched": 0
     }
   ]
