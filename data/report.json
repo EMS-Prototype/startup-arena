@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T09:08:20.061Z",
+  "generatedAt": "2026-12-02T07:22:14.127Z",
   "boardsTried": 46,
-  "boardsOk": 27,
+  "boardsOk": 26,
   "report": [
     {
       "company": "Adobe",
@@ -82,7 +82,7 @@
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 121,
+      "totalOpenRoles": 113,
       "matched": 0
     },
     {
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 297,
-      "matched": 85
+      "totalOpenRoles": 296,
+      "matched": 90
     },
     {
       "company": "Healthians",
@@ -157,7 +157,7 @@
       "ats": "workable",
       "slug": "innovaccer-analytics",
       "status": "ok",
-      "totalOpenRoles": 91,
+      "totalOpenRoles": 90,
       "matched": 56
     },
     {
@@ -187,7 +187,7 @@
       "ats": "lever",
       "slug": "meesho",
       "status": "ok",
-      "totalOpenRoles": 62,
+      "totalOpenRoles": 65,
       "matched": 0
     },
     {
@@ -234,8 +234,8 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 191,
-      "matched": 107
+      "totalOpenRoles": 188,
+      "matched": 104
     },
     {
       "company": "Pine Labs",
@@ -256,7 +256,7 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 22,
+      "totalOpenRoles": 23,
       "matched": 0
     },
     {
@@ -271,7 +271,7 @@
       "ats": "ashby",
       "slug": "sarvam",
       "status": "ok",
-      "totalOpenRoles": 37,
+      "totalOpenRoles": 42,
       "matched": 0
     },
     {
@@ -279,7 +279,7 @@
       "ats": "greenhouse",
       "slug": "slice",
       "status": "ok",
-      "totalOpenRoles": 20,
+      "totalOpenRoles": 18,
       "matched": 0
     },
     {
@@ -293,16 +293,15 @@
       "company": "Sprinklr",
       "ats": "workday",
       "slug": "sprinklr",
-      "status": "ok",
-      "totalOpenRoles": 0,
-      "matched": 0
+      "status": "error",
+      "error": "workday Noida: error HTTP 429"
     },
     {
       "company": "Swiggy",
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 155,
+      "totalOpenRoles": 154,
       "matched": 2
     },
     {
@@ -349,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 390,
+      "totalOpenRoles": 383,
       "matched": 0
     }
   ]
