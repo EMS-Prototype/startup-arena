@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T12:07:49.131Z",
+  "generatedAt": "2026-12-04T08:42:08.885Z",
   "boardsTried": 46,
-  "boardsOk": 27,
+  "boardsOk": 26,
   "report": [
     {
       "company": "Adobe",
@@ -60,7 +60,7 @@
       "ats": "lever",
       "slug": "cred",
       "status": "ok",
-      "totalOpenRoles": 12,
+      "totalOpenRoles": 11,
       "matched": 0
     },
     {
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 283,
-      "matched": 88
+      "totalOpenRoles": 293,
+      "matched": 82
     },
     {
       "company": "Healthians",
@@ -157,8 +157,8 @@
       "ats": "workable",
       "slug": "innovaccer-analytics",
       "status": "ok",
-      "totalOpenRoles": 92,
-      "matched": 57
+      "totalOpenRoles": 91,
+      "matched": 58
     },
     {
       "company": "Ixigo",
@@ -187,7 +187,7 @@
       "ats": "lever",
       "slug": "meesho",
       "status": "ok",
-      "totalOpenRoles": 63,
+      "totalOpenRoles": 61,
       "matched": 0
     },
     {
@@ -234,7 +234,7 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 188,
+      "totalOpenRoles": 187,
       "matched": 104
     },
     {
@@ -256,16 +256,15 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 19,
+      "totalOpenRoles": 15,
       "matched": 0
     },
     {
       "company": "Samsung R&D",
       "ats": "workday",
       "slug": "samsung",
-      "status": "ok",
-      "totalOpenRoles": 0,
-      "matched": 0
+      "status": "error",
+      "error": "workday Noida: error HTTP 429"
     },
     {
       "company": "Sarvam AI",
@@ -302,7 +301,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 147,
+      "totalOpenRoles": 143,
       "matched": 2
     },
     {
@@ -341,7 +340,7 @@
       "ats": "lever",
       "slug": "zeta",
       "status": "ok",
-      "totalOpenRoles": 36,
+      "totalOpenRoles": 37,
       "matched": 0
     },
     {
@@ -349,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 375,
+      "totalOpenRoles": 380,
       "matched": 0
     }
   ]
