@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:42:08.885Z",
+  "generatedAt": "2026-12-04T18:30:55.266Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -82,7 +82,7 @@
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 114,
+      "totalOpenRoles": 113,
       "matched": 0
     },
     {
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 293,
-      "matched": 82
+      "totalOpenRoles": 299,
+      "matched": 88
     },
     {
       "company": "Healthians",
@@ -187,7 +187,7 @@
       "ats": "lever",
       "slug": "meesho",
       "status": "ok",
-      "totalOpenRoles": 61,
+      "totalOpenRoles": 60,
       "matched": 0
     },
     {
@@ -234,8 +234,8 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 187,
-      "matched": 104
+      "totalOpenRoles": 182,
+      "matched": 103
     },
     {
       "company": "Pine Labs",
@@ -256,7 +256,7 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 15,
+      "totalOpenRoles": 16,
       "matched": 0
     },
     {
@@ -279,7 +279,7 @@
       "ats": "greenhouse",
       "slug": "slice",
       "status": "ok",
-      "totalOpenRoles": 18,
+      "totalOpenRoles": 13,
       "matched": 0
     },
     {
@@ -301,7 +301,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 143,
+      "totalOpenRoles": 142,
       "matched": 2
     },
     {
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 380,
+      "totalOpenRoles": 366,
       "matched": 0
     }
   ]
