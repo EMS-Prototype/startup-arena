@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-06T14:03:00.904Z",
+  "generatedAt": "2026-12-06T22:09:02.886Z",
   "boardsTried": 46,
-  "boardsOk": 26,
+  "boardsOk": 27,
   "report": [
     {
       "company": "Adobe",
       "ats": "workday",
       "slug": "adobe",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 26,
+      "matched": 25
     },
     {
       "company": "Atlan",
@@ -301,7 +302,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 141,
+      "totalOpenRoles": 140,
       "matched": 2
     },
     {
@@ -348,7 +349,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 368,
+      "totalOpenRoles": 369,
       "matched": 0
     }
   ]
