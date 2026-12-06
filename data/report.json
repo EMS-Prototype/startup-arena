@@ -1,15 +1,14 @@
 {
-  "generatedAt": "2026-12-06T04:38:32.874Z",
+  "generatedAt": "2026-12-06T14:03:00.904Z",
   "boardsTried": 46,
-  "boardsOk": 27,
+  "boardsOk": 26,
   "report": [
     {
       "company": "Adobe",
       "ats": "workday",
       "slug": "adobe",
-      "status": "ok",
-      "totalOpenRoles": 26,
-      "matched": 26
+      "status": "error",
+      "error": "workday Noida: error HTTP 429"
     },
     {
       "company": "Atlan",
