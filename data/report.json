@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:56:41.874Z",
+  "generatedAt": "2026-12-07T16:33:37.745Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -82,7 +82,7 @@
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 111,
+      "totalOpenRoles": 110,
       "matched": 0
     },
     {
@@ -104,7 +104,7 @@
       "ats": "greenhouse",
       "slug": "groww",
       "status": "ok",
-      "totalOpenRoles": 9,
+      "totalOpenRoles": 8,
       "matched": 0
     },
     {
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 300,
-      "matched": 90
+      "totalOpenRoles": 297,
+      "matched": 86
     },
     {
       "company": "Healthians",
@@ -141,7 +141,7 @@
       "ats": "lever",
       "slug": "hevodata",
       "status": "ok",
-      "totalOpenRoles": 42,
+      "totalOpenRoles": 41,
       "matched": 0
     },
     {
@@ -165,7 +165,7 @@
       "ats": "smartrecruiters",
       "slug": "ixigo",
       "status": "ok",
-      "totalOpenRoles": 8,
+      "totalOpenRoles": 7,
       "matched": 0
     },
     {
@@ -234,8 +234,8 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 184,
-      "matched": 105
+      "totalOpenRoles": 187,
+      "matched": 107
     },
     {
       "company": "Pine Labs",
@@ -256,7 +256,7 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 16,
+      "totalOpenRoles": 15,
       "matched": 0
     },
     {
@@ -279,7 +279,7 @@
       "ats": "greenhouse",
       "slug": "slice",
       "status": "ok",
-      "totalOpenRoles": 13,
+      "totalOpenRoles": 11,
       "matched": 0
     },
     {
@@ -301,7 +301,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 140,
+      "totalOpenRoles": 132,
       "matched": 2
     },
     {
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 366,
+      "totalOpenRoles": 368,
       "matched": 0
     }
   ]
