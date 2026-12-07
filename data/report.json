@@ -1,15 +1,14 @@
 {
-  "generatedAt": "2026-12-06T22:09:02.886Z",
+  "generatedAt": "2026-12-07T04:56:41.874Z",
   "boardsTried": 46,
-  "boardsOk": 27,
+  "boardsOk": 26,
   "report": [
     {
       "company": "Adobe",
       "ats": "workday",
       "slug": "adobe",
-      "status": "ok",
-      "totalOpenRoles": 26,
-      "matched": 25
+      "status": "error",
+      "error": "workday Noida: error HTTP 429"
     },
     {
       "company": "Atlan",
@@ -349,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 369,
+      "totalOpenRoles": 366,
       "matched": 0
     }
   ]
