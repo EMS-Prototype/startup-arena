@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:33:37.745Z",
+  "generatedAt": "2026-12-08T06:34:48.592Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -60,7 +60,7 @@
       "ats": "lever",
       "slug": "cred",
       "status": "ok",
-      "totalOpenRoles": 11,
+      "totalOpenRoles": 10,
       "matched": 0
     },
     {
@@ -82,7 +82,7 @@
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 110,
+      "totalOpenRoles": 111,
       "matched": 0
     },
     {
@@ -120,7 +120,7 @@
       "slug": "hcltech",
       "status": "ok",
       "totalOpenRoles": 297,
-      "matched": 86
+      "matched": 85
     },
     {
       "company": "Healthians",
@@ -157,15 +157,15 @@
       "ats": "workable",
       "slug": "innovaccer-analytics",
       "status": "ok",
-      "totalOpenRoles": 91,
-      "matched": 58
+      "totalOpenRoles": 92,
+      "matched": 59
     },
     {
       "company": "Ixigo",
       "ats": "smartrecruiters",
       "slug": "ixigo",
       "status": "ok",
-      "totalOpenRoles": 7,
+      "totalOpenRoles": 8,
       "matched": 0
     },
     {
@@ -234,7 +234,7 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 187,
+      "totalOpenRoles": 188,
       "matched": 107
     },
     {
@@ -256,7 +256,7 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 15,
+      "totalOpenRoles": 16,
       "matched": 0
     },
     {
@@ -294,7 +294,7 @@
       "ats": "workday",
       "slug": "sprinklr",
       "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "error": "workday Jaipur: error HTTP 429"
     },
     {
       "company": "Swiggy",
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 368,
+      "totalOpenRoles": 362,
       "matched": 0
     }
   ]
