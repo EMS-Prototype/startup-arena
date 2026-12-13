@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T01:39:01.819Z",
+  "generatedAt": "2026-12-13T19:36:32.907Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 298,
-      "matched": 87
+      "totalOpenRoles": 296,
+      "matched": 83
     },
     {
       "company": "Healthians",
@@ -234,7 +234,7 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 190,
+      "totalOpenRoles": 191,
       "matched": 110
     },
     {
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 348,
+      "totalOpenRoles": 347,
       "matched": 0
     }
   ]
