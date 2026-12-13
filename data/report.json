@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:18:21.487Z",
+  "generatedAt": "2026-12-13T01:39:01.819Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 299,
-      "matched": 88
+      "totalOpenRoles": 298,
+      "matched": 87
     },
     {
       "company": "Healthians",
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 347,
+      "totalOpenRoles": 348,
       "matched": 0
     }
   ]
