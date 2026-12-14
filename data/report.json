@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:36:32.907Z",
+  "generatedAt": "2026-12-14T08:47:55.159Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -23,7 +23,7 @@
       "ats": "workday",
       "slug": "browserstack",
       "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "error": "workday Jaipur: error HTTP 429"
     },
     {
       "company": "Cars24",
@@ -60,7 +60,7 @@
       "ats": "lever",
       "slug": "cred",
       "status": "ok",
-      "totalOpenRoles": 6,
+      "totalOpenRoles": 8,
       "matched": 0
     },
     {
@@ -119,7 +119,7 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 296,
+      "totalOpenRoles": 298,
       "matched": 83
     },
     {
@@ -165,7 +165,7 @@
       "ats": "smartrecruiters",
       "slug": "ixigo",
       "status": "ok",
-      "totalOpenRoles": 9,
+      "totalOpenRoles": 10,
       "matched": 0
     },
     {
@@ -187,7 +187,7 @@
       "ats": "lever",
       "slug": "meesho",
       "status": "ok",
-      "totalOpenRoles": 62,
+      "totalOpenRoles": 63,
       "matched": 0
     },
     {
@@ -235,7 +235,7 @@
       "slug": "paytm",
       "status": "ok",
       "totalOpenRoles": 191,
-      "matched": 110
+      "matched": 109
     },
     {
       "company": "Pine Labs",
@@ -256,7 +256,7 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 20,
+      "totalOpenRoles": 21,
       "matched": 0
     },
     {
@@ -271,7 +271,7 @@
       "ats": "ashby",
       "slug": "sarvam",
       "status": "ok",
-      "totalOpenRoles": 48,
+      "totalOpenRoles": 46,
       "matched": 0
     },
     {
@@ -301,7 +301,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 135,
+      "totalOpenRoles": 134,
       "matched": 2
     },
     {
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 347,
+      "totalOpenRoles": 348,
       "matched": 0
     }
   ]
