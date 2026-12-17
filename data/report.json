@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:19:33.169Z",
+  "generatedAt": "2026-12-17T19:26:45.872Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -75,14 +75,14 @@
       "ats": "workday",
       "slug": "fractal",
       "status": "error",
-      "error": "workday Jaipur: error HTTP 429"
+      "error": "workday Noida: error HTTP 429"
     },
     {
       "company": "Freshworks",
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 113,
+      "totalOpenRoles": 116,
       "matched": 0
     },
     {
@@ -104,7 +104,7 @@
       "ats": "greenhouse",
       "slug": "groww",
       "status": "ok",
-      "totalOpenRoles": 10,
+      "totalOpenRoles": 11,
       "matched": 0
     },
     {
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 296,
-      "matched": 83
+      "totalOpenRoles": 295,
+      "matched": 82
     },
     {
       "company": "Healthians",
@@ -141,7 +141,7 @@
       "ats": "lever",
       "slug": "hevodata",
       "status": "ok",
-      "totalOpenRoles": 39,
+      "totalOpenRoles": 41,
       "matched": 0
     },
     {
@@ -279,7 +279,7 @@
       "ats": "greenhouse",
       "slug": "slice",
       "status": "ok",
-      "totalOpenRoles": 9,
+      "totalOpenRoles": 8,
       "matched": 0
     },
     {
@@ -301,8 +301,8 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 129,
-      "matched": 2
+      "totalOpenRoles": 132,
+      "matched": 3
     },
     {
       "company": "Unacademy",
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 343,
+      "totalOpenRoles": 345,
       "matched": 0
     }
   ]
