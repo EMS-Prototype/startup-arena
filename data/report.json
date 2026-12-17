@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T15:41:44.754Z",
+  "generatedAt": "2026-12-17T01:11:22.952Z",
   "boardsTried": 46,
-  "boardsOk": 27,
+  "boardsOk": 26,
   "report": [
     {
       "company": "Adobe",
@@ -74,16 +74,15 @@
       "company": "Fractal",
       "ats": "workday",
       "slug": "fractal",
-      "status": "ok",
-      "totalOpenRoles": 19,
-      "matched": 10
+      "status": "error",
+      "error": "workday Noida: error HTTP 429"
     },
     {
       "company": "Freshworks",
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 112,
+      "totalOpenRoles": 114,
       "matched": 0
     },
     {
@@ -120,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 299,
-      "matched": 83
+      "totalOpenRoles": 296,
+      "matched": 82
     },
     {
       "company": "Healthians",
@@ -349,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 348,
+      "totalOpenRoles": 345,
       "matched": 0
     }
   ]
