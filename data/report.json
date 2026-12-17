@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:11:22.952Z",
+  "generatedAt": "2026-12-17T11:19:33.169Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -60,7 +60,7 @@
       "ats": "lever",
       "slug": "cred",
       "status": "ok",
-      "totalOpenRoles": 9,
+      "totalOpenRoles": 13,
       "matched": 0
     },
     {
@@ -75,14 +75,14 @@
       "ats": "workday",
       "slug": "fractal",
       "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "error": "workday Jaipur: error HTTP 429"
     },
     {
       "company": "Freshworks",
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 114,
+      "totalOpenRoles": 113,
       "matched": 0
     },
     {
@@ -120,7 +120,7 @@
       "slug": "hcltech",
       "status": "ok",
       "totalOpenRoles": 296,
-      "matched": 82
+      "matched": 83
     },
     {
       "company": "Healthians",
@@ -157,8 +157,8 @@
       "ats": "workable",
       "slug": "innovaccer-analytics",
       "status": "ok",
-      "totalOpenRoles": 84,
-      "matched": 55
+      "totalOpenRoles": 87,
+      "matched": 58
     },
     {
       "company": "Ixigo",
@@ -187,7 +187,7 @@
       "ats": "lever",
       "slug": "meesho",
       "status": "ok",
-      "totalOpenRoles": 64,
+      "totalOpenRoles": 63,
       "matched": 0
     },
     {
@@ -234,8 +234,8 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 187,
-      "matched": 106
+      "totalOpenRoles": 186,
+      "matched": 104
     },
     {
       "company": "Pine Labs",
@@ -256,7 +256,7 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 22,
+      "totalOpenRoles": 25,
       "matched": 0
     },
     {
@@ -271,7 +271,7 @@
       "ats": "ashby",
       "slug": "sarvam",
       "status": "ok",
-      "totalOpenRoles": 45,
+      "totalOpenRoles": 46,
       "matched": 0
     },
     {
@@ -279,7 +279,7 @@
       "ats": "greenhouse",
       "slug": "slice",
       "status": "ok",
-      "totalOpenRoles": 8,
+      "totalOpenRoles": 9,
       "matched": 0
     },
     {
@@ -301,7 +301,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 135,
+      "totalOpenRoles": 129,
       "matched": 2
     },
     {
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 345,
+      "totalOpenRoles": 343,
       "matched": 0
     }
   ]
