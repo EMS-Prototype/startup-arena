@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:51:41.880Z",
+  "generatedAt": "2026-12-18T19:21:21.528Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -119,7 +119,7 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 298,
+      "totalOpenRoles": 296,
       "matched": 82
     },
     {
@@ -256,7 +256,7 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 26,
+      "totalOpenRoles": 25,
       "matched": 0
     },
     {
@@ -301,7 +301,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 133,
+      "totalOpenRoles": 136,
       "matched": 3
     },
     {
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 345,
+      "totalOpenRoles": 347,
       "matched": 0
     }
   ]
