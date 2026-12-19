@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:56:51.035Z",
+  "generatedAt": "2026-12-19T22:38:05.920Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 298,
-      "matched": 82
+      "totalOpenRoles": 297,
+      "matched": 83
     },
     {
       "company": "Healthians",
