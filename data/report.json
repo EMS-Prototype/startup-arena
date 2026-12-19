@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-18T23:13:16.397Z",
+  "generatedAt": "2026-12-19T02:55:06.019Z",
   "boardsTried": 46,
-  "boardsOk": 26,
+  "boardsOk": 27,
   "report": [
     {
       "company": "Adobe",
       "ats": "workday",
       "slug": "adobe",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 23,
+      "matched": 19
     },
     {
       "company": "Atlan",
@@ -119,8 +120,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 296,
-      "matched": 81
+      "totalOpenRoles": 298,
+      "matched": 82
     },
     {
       "company": "Healthians",
