@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:23:01.347Z",
+  "generatedAt": "2026-12-19T18:56:51.035Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 299,
-      "matched": 83
+      "totalOpenRoles": 298,
+      "matched": 82
     },
     {
       "company": "Healthians",
@@ -301,7 +301,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 136,
+      "totalOpenRoles": 137,
       "matched": 3
     },
     {
