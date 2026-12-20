@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:39:48.210Z",
+  "generatedAt": "2026-12-20T10:29:20.814Z",
   "boardsTried": 46,
   "boardsOk": 27,
   "report": [
@@ -74,9 +74,8 @@
       "company": "Fractal",
       "ats": "workday",
       "slug": "fractal",
-      "status": "ok",
-      "totalOpenRoles": 19,
-      "matched": 0
+      "status": "error",
+      "error": "workday Noida: error HTTP 429"
     },
     {
       "company": "Freshworks",
@@ -120,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 296,
-      "matched": 82
+      "totalOpenRoles": 298,
+      "matched": 83
     },
     {
       "company": "Healthians",
@@ -264,8 +263,9 @@
       "company": "Samsung R&D",
       "ats": "workday",
       "slug": "samsung",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Sarvam AI",
@@ -349,7 +349,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 345,
+      "totalOpenRoles": 344,
       "matched": 0
     }
   ]
