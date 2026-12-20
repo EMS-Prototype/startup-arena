@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-20T10:29:20.814Z",
+  "generatedAt": "2026-12-20T18:57:24.465Z",
   "boardsTried": 46,
-  "boardsOk": 27,
+  "boardsOk": 29,
   "report": [
     {
       "company": "Adobe",
       "ats": "workday",
       "slug": "adobe",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 22,
+      "matched": 22
     },
     {
       "company": "Atlan",
@@ -74,8 +75,9 @@
       "company": "Fractal",
       "ats": "workday",
       "slug": "fractal",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 19,
+      "matched": 15
     },
     {
       "company": "Freshworks",
@@ -119,8 +121,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 298,
-      "matched": 83
+      "totalOpenRoles": 299,
+      "matched": 84
     },
     {
       "company": "Healthians",
@@ -263,9 +265,8 @@
       "company": "Samsung R&D",
       "ats": "workday",
       "slug": "samsung",
-      "status": "ok",
-      "totalOpenRoles": 0,
-      "matched": 0
+      "status": "error",
+      "error": "workday Noida: error HTTP 429"
     },
     {
       "company": "Sarvam AI",
@@ -294,15 +295,16 @@
       "company": "Sprinklr",
       "ats": "workday",
       "slug": "sprinklr",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Swiggy",
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 137,
+      "totalOpenRoles": 138,
       "matched": 3
     },
     {
@@ -349,7 +351,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 344,
+      "totalOpenRoles": 343,
       "matched": 0
     }
   ]
