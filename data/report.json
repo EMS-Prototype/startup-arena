@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T12:15:46.127Z",
+  "generatedAt": "2026-12-22T20:37:16.822Z",
   "boardsTried": 46,
-  "boardsOk": 26,
+  "boardsOk": 27,
   "report": [
     {
       "company": "Adobe",
@@ -15,15 +15,16 @@
       "ats": "ashby",
       "slug": "atlan",
       "status": "ok",
-      "totalOpenRoles": 8,
+      "totalOpenRoles": 6,
       "matched": 0
     },
     {
       "company": "BrowserStack",
       "ats": "workday",
       "slug": "browserstack",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Cars24",
@@ -82,7 +83,7 @@
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 114,
+      "totalOpenRoles": 113,
       "matched": 0
     },
     {
@@ -119,8 +120,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 299,
-      "matched": 83
+      "totalOpenRoles": 298,
+      "matched": 82
     },
     {
       "company": "Healthians",
@@ -234,7 +235,7 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 187,
+      "totalOpenRoles": 185,
       "matched": 104
     },
     {
@@ -256,7 +257,7 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 25,
+      "totalOpenRoles": 24,
       "matched": 0
     },
     {
@@ -279,7 +280,7 @@
       "ats": "greenhouse",
       "slug": "slice",
       "status": "ok",
-      "totalOpenRoles": 7,
+      "totalOpenRoles": 5,
       "matched": 0
     },
     {
@@ -301,7 +302,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 131,
+      "totalOpenRoles": 133,
       "matched": 4
     },
     {
@@ -348,7 +349,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 335,
+      "totalOpenRoles": 334,
       "matched": 0
     }
   ]
