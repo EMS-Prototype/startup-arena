@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-23T03:52:23.187Z",
+  "generatedAt": "2026-12-23T11:54:39.474Z",
   "boardsTried": 46,
-  "boardsOk": 26,
+  "boardsOk": 27,
   "report": [
     {
       "company": "Adobe",
       "ats": "workday",
       "slug": "adobe",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 23,
+      "matched": 21
     },
     {
       "company": "Atlan",
@@ -82,7 +83,7 @@
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 113,
+      "totalOpenRoles": 114,
       "matched": 0
     },
     {
@@ -119,8 +120,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 295,
-      "matched": 80
+      "totalOpenRoles": 293,
+      "matched": 81
     },
     {
       "company": "Healthians",
@@ -141,7 +142,7 @@
       "ats": "lever",
       "slug": "hevodata",
       "status": "ok",
-      "totalOpenRoles": 39,
+      "totalOpenRoles": 38,
       "matched": 0
     },
     {
@@ -187,7 +188,7 @@
       "ats": "lever",
       "slug": "meesho",
       "status": "ok",
-      "totalOpenRoles": 62,
+      "totalOpenRoles": 63,
       "matched": 0
     },
     {
@@ -234,8 +235,8 @@
       "ats": "lever",
       "slug": "paytm",
       "status": "ok",
-      "totalOpenRoles": 185,
-      "matched": 104
+      "totalOpenRoles": 186,
+      "matched": 105
     },
     {
       "company": "Pine Labs",
@@ -256,7 +257,7 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 24,
+      "totalOpenRoles": 23,
       "matched": 0
     },
     {
@@ -271,7 +272,7 @@
       "ats": "ashby",
       "slug": "sarvam",
       "status": "ok",
-      "totalOpenRoles": 46,
+      "totalOpenRoles": 47,
       "matched": 0
     },
     {
@@ -348,7 +349,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 332,
+      "totalOpenRoles": 329,
       "matched": 0
     }
   ]
