@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:54:39.474Z",
+  "generatedAt": "2026-12-23T20:17:05.559Z",
   "boardsTried": 46,
   "boardsOk": 27,
   "report": [
@@ -8,8 +8,8 @@
       "ats": "workday",
       "slug": "adobe",
       "status": "ok",
-      "totalOpenRoles": 23,
-      "matched": 21
+      "totalOpenRoles": 24,
+      "matched": 18
     },
     {
       "company": "Atlan",
@@ -83,7 +83,7 @@
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 114,
+      "totalOpenRoles": 116,
       "matched": 0
     },
     {
@@ -120,8 +120,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 293,
-      "matched": 81
+      "totalOpenRoles": 207,
+      "matched": 86
     },
     {
       "company": "Healthians",
@@ -349,7 +349,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 329,
+      "totalOpenRoles": 320,
       "matched": 0
     }
   ]
