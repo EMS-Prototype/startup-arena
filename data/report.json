@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T11:59:25.232Z",
+  "generatedAt": "2026-12-24T20:21:29.154Z",
   "boardsTried": 46,
-  "boardsOk": 26,
+  "boardsOk": 27,
   "report": [
     {
       "company": "Adobe",
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 211,
-      "matched": 92
+      "totalOpenRoles": 209,
+      "matched": 95
     },
     {
       "company": "Healthians",
@@ -141,7 +141,7 @@
       "ats": "lever",
       "slug": "hevodata",
       "status": "ok",
-      "totalOpenRoles": 38,
+      "totalOpenRoles": 39,
       "matched": 0
     },
     {
@@ -256,15 +256,16 @@
       "ats": "greenhouse",
       "slug": "razorpaysoftwareprivatelimited",
       "status": "ok",
-      "totalOpenRoles": 21,
+      "totalOpenRoles": 20,
       "matched": 0
     },
     {
       "company": "Samsung R&D",
       "ats": "workday",
       "slug": "samsung",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Sarvam AI",
@@ -301,7 +302,7 @@
       "ats": "smartrecruiters",
       "slug": "swiggy",
       "status": "ok",
-      "totalOpenRoles": 130,
+      "totalOpenRoles": 124,
       "matched": 4
     },
     {
@@ -348,7 +349,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 321,
+      "totalOpenRoles": 320,
       "matched": 0
     }
   ]
