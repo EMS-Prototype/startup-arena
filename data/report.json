@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T03:42:03.588Z",
+  "generatedAt": "2026-12-25T11:51:23.303Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 211,
-      "matched": 94
+      "totalOpenRoles": 204,
+      "matched": 92
     },
     {
       "company": "Healthians",
@@ -235,7 +235,7 @@
       "slug": "paytm",
       "status": "ok",
       "totalOpenRoles": 188,
-      "matched": 107
+      "matched": 106
     },
     {
       "company": "Pine Labs",
