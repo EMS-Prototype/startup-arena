@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T20:21:29.154Z",
+  "generatedAt": "2026-12-25T03:42:03.588Z",
   "boardsTried": 46,
-  "boardsOk": 27,
+  "boardsOk": 26,
   "report": [
     {
       "company": "Adobe",
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 209,
-      "matched": 95
+      "totalOpenRoles": 211,
+      "matched": 94
     },
     {
       "company": "Healthians",
@@ -263,9 +263,8 @@
       "company": "Samsung R&D",
       "ats": "workday",
       "slug": "samsung",
-      "status": "ok",
-      "totalOpenRoles": 0,
-      "matched": 0
+      "status": "error",
+      "error": "workday Noida: error HTTP 429"
     },
     {
       "company": "Sarvam AI",
