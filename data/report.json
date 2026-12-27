@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T23:12:25.378Z",
+  "generatedAt": "2026-12-27T03:10:46.467Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -23,7 +23,7 @@
       "ats": "workday",
       "slug": "browserstack",
       "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "error": "workday Jaipur: error HTTP 429"
     },
     {
       "company": "Cars24",
@@ -119,7 +119,7 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 204,
+      "totalOpenRoles": 201,
       "matched": 91
     },
     {
@@ -264,7 +264,7 @@
       "ats": "workday",
       "slug": "samsung",
       "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "error": "workday Jaipur: error HTTP 429"
     },
     {
       "company": "Sarvam AI",
