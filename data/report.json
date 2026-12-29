@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T23:59:25.493Z",
+  "generatedAt": "2026-12-29T06:04:43.322Z",
   "boardsTried": 46,
-  "boardsOk": 26,
+  "boardsOk": 28,
   "report": [
     {
       "company": "Adobe",
@@ -74,8 +74,9 @@
       "company": "Fractal",
       "ats": "workday",
       "slug": "fractal",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 20,
+      "matched": 11
     },
     {
       "company": "Freshworks",
@@ -119,8 +120,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 199,
-      "matched": 95
+      "totalOpenRoles": 197,
+      "matched": 92
     },
     {
       "company": "Healthians",
@@ -271,7 +272,7 @@
       "ats": "ashby",
       "slug": "sarvam",
       "status": "ok",
-      "totalOpenRoles": 50,
+      "totalOpenRoles": 48,
       "matched": 0
     },
     {
@@ -293,8 +294,9 @@
       "company": "Sprinklr",
       "ats": "workday",
       "slug": "sprinklr",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Swiggy",
@@ -348,7 +350,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 310,
+      "totalOpenRoles": 309,
       "matched": 0
     }
   ]
