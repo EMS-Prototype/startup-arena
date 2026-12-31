@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:57:23.278Z",
+  "generatedAt": "2026-12-31T04:06:38.200Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -75,7 +75,7 @@
       "ats": "workday",
       "slug": "fractal",
       "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "error": "workday Jaipur: error HTTP 429"
     },
     {
       "company": "Freshworks",
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 172,
-      "matched": 92
+      "totalOpenRoles": 168,
+      "matched": 89
     },
     {
       "company": "Healthians",
@@ -348,7 +348,7 @@
       "ats": "greenhouse",
       "slug": "zscaler",
       "status": "ok",
-      "totalOpenRoles": 309,
+      "totalOpenRoles": 304,
       "matched": 0
     }
   ]
