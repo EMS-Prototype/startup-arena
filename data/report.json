@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T04:24:47.945Z",
+  "generatedAt": "2027-01-01T13:17:17.711Z",
   "boardsTried": 46,
-  "boardsOk": 26,
+  "boardsOk": 28,
   "report": [
     {
       "company": "Adobe",
@@ -22,8 +22,9 @@
       "company": "BrowserStack",
       "ats": "workday",
       "slug": "browserstack",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Cars24",
@@ -119,8 +120,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 163,
-      "matched": 85
+      "totalOpenRoles": 165,
+      "matched": 86
     },
     {
       "company": "Healthians",
@@ -293,8 +294,9 @@
       "company": "Sprinklr",
       "ats": "workday",
       "slug": "sprinklr",
-      "status": "error",
-      "error": "workday Noida: error HTTP 429"
+      "status": "ok",
+      "totalOpenRoles": 0,
+      "matched": 0
     },
     {
       "company": "Swiggy",
