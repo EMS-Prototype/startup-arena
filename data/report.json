@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:07:15.823Z",
+  "generatedAt": "2027-01-01T04:24:47.945Z",
   "boardsTried": 46,
   "boardsOk": 26,
   "report": [
@@ -82,7 +82,7 @@
       "ats": "smartrecruiters",
       "slug": "freshworks",
       "status": "ok",
-      "totalOpenRoles": 116,
+      "totalOpenRoles": 113,
       "matched": 0
     },
     {
@@ -119,8 +119,8 @@
       "ats": "sfapi",
       "slug": "hcltech",
       "status": "ok",
-      "totalOpenRoles": 165,
-      "matched": 87
+      "totalOpenRoles": 163,
+      "matched": 85
     },
     {
       "company": "Healthians",
